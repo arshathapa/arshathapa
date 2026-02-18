@@ -1,9 +1,8 @@
 
 ### Hey, I'm Arsha 👋
 
-I'm a CS grad and former TPM making a deliberate move into AI/ML engineering. My background is a mix of shipping products, wrangling cross-functional teams, and getting things done in ambiguous environments — and now I'm channeling all of that into building intelligent systems. I'm building in public, so this profile is always evolving.
-
-I'm especially drawn to **developer tools and productivity** — the kind of AI that helps engineers work smarter. But I'm equally interested in the ML fundamentals underneath it all: how models learn, how to evaluate them properly, and how to get them into production reliably.
+I'm a CS grad with a background in technical product management. I build AI-powered tools and applications — particularly in the developer productivity space. My background is a mix of shipping products, wrangling cross-functional teams, and getting things done in ambiguous environments. I'm building in public, so this profile is always evolving.
+I'm especially drawn to developer tools and productivity — the kind of AI that helps engineers work smarter. But I'm equally interested in the ML fundamentals underneath it all: how models learn, how to evaluate them properly, and how to get them into production reliably.
 
 ### What I'm Working On
 
